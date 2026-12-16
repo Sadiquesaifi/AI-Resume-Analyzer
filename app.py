@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 # Website header
-st.title("📄 AI Resume Analyzer")
+st.title("📄 AI Resume Analyzer","mohd sadique saifi", " mohd uvais")
 st.subheader("Smart Resume Analysis & Job Matching")
 
 st.write(
