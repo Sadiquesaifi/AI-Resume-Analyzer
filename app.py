@@ -18,15 +18,7 @@ st.markdown(
 )
 
 # Website header
-st.title("📄 AI Resume Analyzer","mohd sadique saifi", " mohd uvais")
-st.subheader("Smart Resume Analysis & Job Matching")
 
-st.write(
-    "Upload your resume and discover suitable job opportunities "
-    "based on your skills."
-)
-
-st.divider()
 
 # Candidate details
 st.header("Candidate Information")
