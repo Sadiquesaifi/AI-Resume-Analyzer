@@ -5,10 +5,16 @@ import os
 
 from matching import analyze_resume
 
-st.set_page_config(
-    page_title="AI Resume Analyzer",
-    page_icon="📄",
-    layout="wide"
+st.title("📄 AI Resume Analyzer")
+
+st.markdown(
+    """
+    <div style="text-align: center;">
+        <h4>Developed By</h4>
+        <p>Mohd Sadique Saifi & Mohd Uvais</p>
+    </div>
+    """,
+    unsafe_allow_html=True
 )
 
 # Website header
